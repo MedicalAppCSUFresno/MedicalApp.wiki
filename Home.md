@@ -1,4 +1,4 @@
-Help! The quick, easy application to help with medical needs!
+# Help! The quick, easy application to help with medical needs!
 
 [[Introduction|Introduction]]
 
