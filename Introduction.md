@@ -3,7 +3,7 @@
 
 #  1.1 Purpose
 
-Help! is an android application that will offer physician-reviewed healthy living and lifestyle information. It will allow its user to uncover any known disease that they might endure or encounter. The goal for this wiki is to aid as a collection of goals and requirements for this application throughout the project life cycle. (get an A *cough cough*)
+Help! is an android application that will offer physician-reviewed healthy living and lifestyle information. It will allow its user to uncover any known disease that they might endure or encounter. The goal for this wiki is to aid as a collection of goals and requirements for this application throughout the project life cycle. 
 
 # 1.2 Scope
 
