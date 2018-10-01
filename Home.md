@@ -1,7 +1,7 @@
 ## Help! The quick, easy application to help with medical needs!
 
-[[Introduction|Introduction]]
+[[1. Introduction|1. Introduction]]
 
-[[Description|Description]]
+[[2. Description|2. Description]]
 
-[[Requirements|Requirements]]
+[[3. Requirements|3. Requirements]]
