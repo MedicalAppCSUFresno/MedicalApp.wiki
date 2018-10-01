@@ -5,3 +5,5 @@
 [[2. Description|2. Description]]
 
 [[3. Requirements|3. Requirements]]
+
+[[4. Diagrams|4. Diagrams]]
